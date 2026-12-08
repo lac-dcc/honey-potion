@@ -9,7 +9,7 @@ To create a docker image out of this docker file, you can run the following comm
 git clone https://github.com/lac-dcc/honey-potion.git
 # Move to where the Docker file is located:
 #
-cd honey-potion/artifact/docker/
+cd honey-potion/resources/artifact/docker/
 # Build the image. This step takes about twenty minutes:
 #
 docker build -t docker-artifact -f Dockerfile .
