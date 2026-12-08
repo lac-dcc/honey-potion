@@ -192,4 +192,4 @@ See the `examples/` directory in the Honey Potion repository for:
 
 ---
 
-For more details, consult the documentation in `docs/guides/` and the README. Honey Potion brings the power of eBPF to Elixir, making kernel programming accessible to all developers.
+For more details, consult the documentation in `guides/` and the README. Honey Potion brings the power of eBPF to Elixir, making kernel programming accessible to all developers.

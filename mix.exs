@@ -37,7 +37,7 @@ defmodule Honey.MixProject do
 
   def package do
     [
-      files: ~w(lib .formatter.exs mix.exs README.md LICENSE),
+      files: ~w(lib guides .formatter.exs mix.exs README.md LICENSE),
       maintainers: [
         "Compilers Laboratory - Federal University of Minas Gerais (UFMG), Brazil",
         "Adriano Santos - <solid.sistemas@gmail.com>"
@@ -60,11 +60,17 @@ defmodule Honey.MixProject do
       assets: "assets",
       formatters: ["html"],
       extras: [
-        "docs/guides/getting_started/quickstart.md",
-        "docs/guides/getting_started/language.md",
-        "docs/guides/advanced/concepts/honey.md",
-        "docs/guides/advanced/concepts/makefile.md"
+        "guides/getting_started/quickstart.md",
+        "guides/getting_started/language.md",
+        "guides/advanced/mix_tasks.md",
+        "guides/advanced/Logger.md",
+        "guides/advanced/concepts/honey.md",
+        "guides/advanced/concepts/makefile.md",
+        "guides/cheatsheets/syntax_cheatsheet.md",
+        "guides/cheatsheets/commands_cheatsheet.md",
+        "guides/cheatsheets/helpers_cheatsheet.md"
       ],
+      skip_undefined_reference_warnings_on: ["README.md"],
       groups_for_modules: [
         API: [
           Honey
@@ -84,7 +90,14 @@ defmodule Honey.MixProject do
         Compiler: [
           Honey.Compiler.CodeGenerator,
           Honey.Compiler.Translator,
-          Honey.Compiler.Pipeline
+          Honey.Compiler.Pipeline,
+          Honey.Compiler.EbpfCompiler
+        ],
+        "Mix Tasks": [
+          Mix.Tasks.Honey.Install,
+          Mix.Tasks.Honey.Uninstall,
+          Mix.Tasks.Honey.Run,
+          Mix.Tasks.Honey.List
         ],
         Optimizations: [
           Honey.Optimization.Optimizer,
@@ -107,8 +120,9 @@ defmodule Honey.MixProject do
         ]
       ],
       groups_for_extras: [
-        "Getting Started": ~r"^docs/guides/getting_started/",
-        Advanced: ~r"^docs/guides/advanced/"
+        "Getting Started": ~r"^guides/getting_started/",
+        Advanced: ~r"^guides/advanced/",
+        Cheatsheets: ~r"^guides/cheatsheets/"
       ]
     ]
   end
