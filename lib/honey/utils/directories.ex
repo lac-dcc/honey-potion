@@ -25,7 +25,7 @@ defmodule Honey.Utils.Directories do
   """
   def libsdir() do
     libsdir = __ENV__.file |> Path.dirname()
-    Path.absname("./../../benchmarks/libs/libbpf/src", libsdir) |> Path.expand()
+    Path.absname("./../../resources/benchmarks/libs/libbpf/src", libsdir) |> Path.expand()
   end
 
   # Creates the directories of the name given in the method

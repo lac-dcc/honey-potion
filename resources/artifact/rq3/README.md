@@ -65,7 +65,7 @@ root@docker:/honey-potion/artifact# sudo bpftool prog profile id 63 duration 5 c
 
 This command will print the number of eBPF instructions and cycles executed by the program. See Figure 1 for an explanation of these reports.
 
-![How to profile eBPF programs](../../assets/howToProfile.png "How to profile eBPF programs")
+![How to profile eBPF programs](../../resources/assets/howToProfile.png "How to profile eBPF programs")
 
 Three of the programs can be profiled using the three first steps of Figure 1: [HelloWorld](../../examples/lib/HelloWorld.ex), [CountSysCalls](../../examples/lib/CountSysCalls.ex) and [ForceKill](../../examples/lib/Forcekill.ex).
 In this case, use `duration 10` when invoking `bpftool prog profile`.

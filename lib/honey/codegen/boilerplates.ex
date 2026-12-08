@@ -51,7 +51,7 @@ defmodule Honey.Codegen.Boilerplates do
     #include <bpf/libbpf.h>
     #include <stdio.h>
     #include <unistd.h>
-    #include <runtime_generic.bpf.h>
+    #include "runtime_generic.bpf.h"
     #include "#{module_name}.skel.h"\n
     // xdp_md includes
     #include <net/if.h>
