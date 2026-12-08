@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document outlines the **additional** enhancements required for the Honey Potion compiler to enable the creation of an Elixir-based memory monitor that matches the functionality and complexity of the C implementation in `/benchmarks/memorymonitor/`. 
+This document outlines the **additional** enhancements required for the Honey Potion compiler to enable the creation of an Elixir-based memory monitor that matches the functionality and complexity of the C implementation in `/resources/benchmarks/memorymonitor/`. 
 
 **Note**: This document is **complementary** to `COMPILER_ENHANCEMENT_REQUIREMENTS.md` and focuses only on features **specific to memory monitoring** that are not covered in the general CPU monitor requirements.
 

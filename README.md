@@ -13,7 +13,7 @@
 
 In this alpha version, Honey Potion translates Elixir code into a subset of C that leverages [libbpf](https://github.com/libbpf/libbpf). The generated C code is then compiled using `clang` to produce the eBPF bytecode, which can be loaded into the kernel.
 
-![Honey Potion Logo](./assets/honey.png)
+![Honey Potion Logo](./resources/assets/honey.png)
 
 ---
 
@@ -37,7 +37,7 @@ Honey Potion requires the following dependencies, listed with their Ubuntu packa
 
 Prefer a video tutorial? Check out the [Honey Potion YouTube playlist](https://www.youtube.com/playlist?list=PL9cmSHf85lF5HzCha020qegkKQ3GpiEBY) with step-by-step guides.
 
-[![YouTube Thumbnail](./assets/youtube.png)](https://www.youtube.com/playlist?list=PL9cmSHf85lF5HzCha020qegkKQ3GpiEBY)
+[![YouTube Thumbnail](./resources/assets/youtube.png)](https://www.youtube.com/playlist?list=PL9cmSHf85lF5HzCha020qegkKQ3GpiEBY)
 
 ---
 

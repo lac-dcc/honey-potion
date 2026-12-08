@@ -25,7 +25,7 @@ $(SRC_DIR)/obj/$(TARGET).bpf.o: $(SRC_DIR)/src/$(TARGET).bpf.c $(C_BOILERPLATES)
 	${LLVM13}/llc -march=bpf -filetype=obj -o $(SRC_DIR)/obj/$(TARGET).bpf.o $(SRC_DIR)/obj/$(TARGET).bpf.ll
 ```
 
-In the first step, we take the back-end file (.bpf.c) and use clang to compile the .bpf.ll and .bpf.o files. To do this we depend on the BPF libraries located in /benchmarks/libs and the boilerplates located in /priv/C_Boilerplates. 
+In the first step, we take the back-end file (.bpf.c) and use clang to compile the .bpf.ll and .bpf.o files. To do this we depend on the BPF libraries located in /resources/benchmarks/libs and the boilerplates located in /priv/C_Boilerplates. 
 
 As for the flags we use, they are mostly self-explanatory, like -target bpf to make sure we get BPF bytecodes and so on.
 

@@ -56,8 +56,8 @@ defmodule Honey.MixProject do
       homepage_url: @source_url,
       source_url: @source_url,
       source_ref: @version,
-      logo: "assets/honey.png",
-      assets: "assets",
+      logo: "resources/assets/honey.png",
+      assets: "resources/assets",
       formatters: ["html"],
       extras: [
         "guides/getting_started/quickstart.md",
