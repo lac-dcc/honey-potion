@@ -2,7 +2,7 @@
 #include <bpf/libbpf.h>
 #include <stdio.h>
 #include <unistd.h>
-#include <runtime_generic.bpf.h>
+#include "runtime_generic.bpf.h"
 #include "HelloWorld.skel.h"
 
 // xdp_md includes

@@ -1,5 +1,5 @@
-// Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:33
-// Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:343
+// Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:33
+// Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:343
 #include <linux/bpf.h>
 #include <bpf/bpf_helpers.h>
 #include <stddef.h>
@@ -7,7 +7,7 @@
 #include <runtime_functions.bpf.c>
 
 
-// Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:658
+// Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:658
 typedef struct syscalls_enter_write_args
 {
   /**
@@ -23,14 +23,14 @@ typedef struct syscalls_enter_write_args
    const char * buf;
    size_t count;
 } syscalls_enter_write_args;
-// Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:685
+// Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:685
 char LICENSE[] SEC("license") = "Dual BSD/GPL";
 
 
-// Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:719
+// Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:719
 SEC("tracepoint/syscalls/sys_enter_write")
 int main_func(syscalls_enter_write_args *ctx_arg) {
-  // Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:483
+  // Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:483
 StrFormatSpec str_param1;
 StrFormatSpec str_param2;
 StrFormatSpec str_param3;
@@ -88,14 +88,14 @@ if (!tuple_pool_index)
 *tuple_pool_index = 0;
 
   // =============== beginning of user code ===============
-  // Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/compiler/translator.ex:191
-Generic helper_var_1384 = ATOM_NIL;
-bpf_printk("Hello World", helper_var_1384.value.integer);
-int helper_var_1416 = 0;
+  // Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/compiler/translator.ex:191
+Generic helper_var_964 = ATOM_NIL;
+bpf_printk("Hello World", helper_var_964.value.integer);
+int helper_var_996 = 0;
 
   // =============== end of user code ==============
-  // Generated at /home/adrianosantos/workspaces/git/me/honey-potion/lib/honey/codegen/boilerplates.ex:570
-return helper_var_1416;
+  // Generated at /home/adrianosantos/workspaces/git/oss/honey/honey-potion/lib/honey/codegen/boilerplates.ex:570
+return helper_var_996;
 CATCH:
   bpf_printk("** %s\n", op_result.exception_msg);
   return 0;
